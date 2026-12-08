@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:25:15.861Z",
+  "generated_at": "2026-12-27T15:24:20.947Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -525,6 +525,71 @@
       "path": "math/0334-naive-matrix-multiply-loads-per-output-and-why-tiling-exists",
       "first_solved_at": "2026-12-27T14:25:15.015Z",
       "last_pushed_at": "2026-12-27T14:25:15.015Z"
+    },
+    "problem:121": {
+      "kind": "problem",
+      "id": "121",
+      "title": "Vector Element-wise Sum",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/121",
+      "path": "problems/0121-vector-element-wise-sum",
+      "first_solved_at": "2026-12-08T02:53:49.759Z",
+      "last_pushed_at": "2026-12-08T02:53:49.759Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:2": {
+      "kind": "problem",
+      "id": "2",
+      "title": "Transpose of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/2",
+      "path": "problems/0002-transpose-of-a-matrix",
+      "first_solved_at": "2026-12-08T03:06:45.581Z",
+      "last_pushed_at": "2026-12-08T03:06:45.581Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:3": {
+      "kind": "problem",
+      "id": "3",
+      "title": "Reshape Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3",
+      "path": "problems/0003-reshape-matrix",
+      "first_solved_at": "2026-12-08T03:11:44.913Z",
+      "last_pushed_at": "2026-12-08T03:11:44.913Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:1": {
+      "kind": "problem",
+      "id": "1",
+      "title": "Matrix-Vector Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1",
+      "path": "problems/0001-matrix-vector-dot-product",
+      "first_solved_at": "2026-12-08T03:23:26.948Z",
+      "last_pushed_at": "2026-12-08T03:23:26.948Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:116": {
+      "kind": "problem",
+      "id": "116",
+      "title": "Derivative of a Polynomial",
+      "difficulty": "easy",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/116",
+      "path": "problems/0116-derivative-of-a-polynomial",
+      "first_solved_at": "2026-12-08T03:31:25.256Z",
+      "last_pushed_at": "2026-12-08T03:31:25.256Z",
+      "language": "python",
+      "lines": 3
     }
   }
 }
