@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:24:20.947Z",
+  "generated_at": "2026-12-27T15:24:24.188Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -590,6 +590,58 @@
       "last_pushed_at": "2026-12-08T03:31:25.256Z",
       "language": "python",
       "lines": 3
+    },
+    "problem:309": {
+      "kind": "problem",
+      "id": "309",
+      "title": "Product Rule for Derivatives",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/309",
+      "path": "problems/0309-product-rule-for-derivatives",
+      "first_solved_at": "2026-12-18T07:55:04.325Z",
+      "last_pushed_at": "2026-12-18T07:55:04.325Z",
+      "language": "python",
+      "lines": 26
+    },
+    "problem:308": {
+      "kind": "problem",
+      "id": "308",
+      "title": "Gradient Direction and Magnitude",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/308",
+      "path": "problems/0308-gradient-direction-and-magnitude",
+      "first_solved_at": "2026-12-18T13:21:56.505Z",
+      "last_pushed_at": "2026-12-18T13:21:56.505Z",
+      "language": "python",
+      "lines": 33
+    },
+    "problem:313": {
+      "kind": "problem",
+      "id": "313",
+      "title": "Numerical Gradient Checking",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/313",
+      "path": "problems/0313-numerical-gradient-checking",
+      "first_solved_at": "2026-12-18T13:44:59.721Z",
+      "last_pushed_at": "2026-12-18T13:44:59.721Z",
+      "language": "python",
+      "lines": 33
+    },
+    "problem:214": {
+      "kind": "problem",
+      "id": "214",
+      "title": "Chain Rule for Composite Functions",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/214",
+      "path": "problems/0214-chain-rule-for-composite-functions",
+      "first_solved_at": "2026-12-18T14:11:41.639Z",
+      "last_pushed_at": "2026-12-18T14:11:41.639Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
