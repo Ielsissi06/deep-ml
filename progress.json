@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:24:24.188Z",
+  "generated_at": "2026-12-27T15:24:26.484Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -642,6 +642,97 @@
       "last_pushed_at": "2026-12-18T14:11:41.639Z",
       "language": "python",
       "lines": 41
+    },
+    "problem:2858": {
+      "kind": "problem",
+      "id": "2858",
+      "title": "The Derivative Along a Path: Multivariable Chain Rule with a Finite-Difference Check",
+      "difficulty": "easy",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/2858",
+      "path": "problems/2858-the-derivative-along-a-path-multivariable-chain-rule-with-a-finite-difference-check",
+      "first_solved_at": "2026-12-19T06:50:07.988Z",
+      "last_pushed_at": "2026-12-19T06:50:07.988Z",
+      "language": "python",
+      "lines": 34
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-12-19T07:49:11.033Z",
+      "last_pushed_at": "2026-12-19T07:49:11.033Z",
+      "language": "python",
+      "lines": 26
+    },
+    "problem:47": {
+      "kind": "problem",
+      "id": "47",
+      "title": "Implement Gradient Descent Variants with MSE Loss",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/47",
+      "path": "problems/0047-implement-gradient-descent-variants-with-mse-loss",
+      "first_solved_at": "2026-12-19T08:54:26.819Z",
+      "last_pushed_at": "2026-12-19T08:54:26.819Z",
+      "language": "python",
+      "lines": 33
+    },
+    "problem:78": {
+      "kind": "problem",
+      "id": "78",
+      "title": "Descriptive Statistics Calculator",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/78",
+      "path": "problems/0078-descriptive-statistics-calculator",
+      "first_solved_at": "2026-12-19T09:18:29.846Z",
+      "last_pushed_at": "2026-12-19T09:18:29.846Z",
+      "language": "python",
+      "lines": 52
+    },
+    "problem:2236": {
+      "kind": "problem",
+      "id": "2236",
+      "title": "Coefficient of Variation per Group with Small-Sample Correction",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/2236",
+      "path": "problems/2236-coefficient-of-variation-per-group-with-small-sample-correction",
+      "first_solved_at": "2026-12-19T10:01:10.507Z",
+      "last_pushed_at": "2026-12-19T10:01:10.507Z",
+      "language": "python",
+      "lines": 22
+    },
+    "problem:16": {
+      "kind": "problem",
+      "id": "16",
+      "title": "Feature Scaling Implementation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/16",
+      "path": "problems/0016-feature-scaling-implementation",
+      "first_solved_at": "2026-12-19T10:29:22.228Z",
+      "last_pushed_at": "2026-12-19T10:29:22.228Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:112": {
+      "kind": "problem",
+      "id": "112",
+      "title": "Min-Max Scaling of Feature Values",
+      "difficulty": "easy",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/112",
+      "path": "problems/0112-min-max-scaling-of-feature-values",
+      "first_solved_at": "2026-12-19T10:33:35.195Z",
+      "last_pushed_at": "2026-12-19T10:33:35.195Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
