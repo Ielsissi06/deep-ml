@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:11:27.454Z",
+  "generated_at": "2026-12-19T08:59:37.897Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -142,6 +142,19 @@
       "path": "math/0130-why-minibatches-gradient-variance-vs-batch-size",
       "first_solved_at": "2026-12-19T08:11:26.606Z",
       "last_pushed_at": "2026-12-19T08:11:26.606Z"
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-19T08:59:36.899Z",
+      "last_pushed_at": "2026-12-19T08:59:36.899Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
