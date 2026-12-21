@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:48:39.886Z",
+  "generated_at": "2026-12-21T06:06:38.789Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -238,6 +238,17 @@
       "path": "math/0036-multivariate-gaussians",
       "first_solved_at": "2026-12-21T05:48:39.112Z",
       "last_pushed_at": "2026-12-21T05:48:39.112Z"
+    },
+    "math:33": {
+      "kind": "math",
+      "id": "33",
+      "title": "Expectation and Variance Algebra",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/33",
+      "path": "math/0033-expectation-and-variance-algebra",
+      "first_solved_at": "2026-12-21T06:06:37.981Z",
+      "last_pushed_at": "2026-12-21T06:06:37.981Z"
     }
   }
 }
