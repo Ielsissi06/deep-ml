@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:24:31.529Z",
+  "generated_at": "2026-12-27T15:24:33.743Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -850,6 +850,58 @@
       "last_pushed_at": "2026-12-21T07:04:24.186Z",
       "language": "python",
       "lines": 5
+    },
+    "problem:23": {
+      "kind": "problem",
+      "id": "23",
+      "title": "Softmax Activation Function Implementation ",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/23",
+      "path": "problems/0023-softmax-activation-function-implementation",
+      "first_solved_at": "2026-12-22T14:42:16.519Z",
+      "last_pushed_at": "2026-12-22T14:42:16.519Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:219": {
+      "kind": "problem",
+      "id": "219",
+      "title": "Derivative of Softmax",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/219",
+      "path": "problems/0219-derivative-of-softmax",
+      "first_solved_at": "2026-12-22T15:00:27.239Z",
+      "last_pushed_at": "2026-12-22T15:00:27.239Z",
+      "language": "python",
+      "lines": 35
+    },
+    "problem:220": {
+      "kind": "problem",
+      "id": "220",
+      "title": "Derivative of Cross-Entropy Loss w.r.t. Logits",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/220",
+      "path": "problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits",
+      "first_solved_at": "2026-12-22T15:08:42.067Z",
+      "last_pushed_at": "2026-12-22T15:08:42.067Z",
+      "language": "python",
+      "lines": 28
+    },
+    "problem:914": {
+      "kind": "problem",
+      "id": "914",
+      "title": "Numerically Stable Cross-Entropy",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/914",
+      "path": "problems/0914-numerically-stable-cross-entropy",
+      "first_solved_at": "2026-12-22T15:30:32.052Z",
+      "last_pushed_at": "2026-12-22T15:30:32.052Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }

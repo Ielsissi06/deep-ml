@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**70** solved · 27 problems · 1 labs · 30 math · 12 intuition
+**74** solved · 31 problems · 1 labs · 30 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -29,15 +29,19 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-08 | [solution](problems/0003-reshape-matrix) |
 | [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-12-20 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
 | [Sigmoid Activation Function Understanding](https://www.deep-ml.com/problems/22) | easy | 2026-12-21 | [solution](problems/0022-sigmoid-activation-function-understanding) |
+| [Softmax Activation Function Implementation ](https://www.deep-ml.com/problems/23) | easy | 2026-12-22 | [solution](problems/0023-softmax-activation-function-implementation) |
 | [The Derivative Along a Path: Multivariable Chain Rule with a Finite-Difference Check](https://www.deep-ml.com/problems/2858) | easy | 2026-12-19 | [solution](problems/2858-the-derivative-along-a-path-multivariable-chain-rule-with-a-finite-difference-check) |
 | [The Hopfield Update Rule: Two-State Neurons Updated One at a Time](https://www.deep-ml.com/problems/2519) | easy | 2026-11-30 | [solution](problems/2519-the-hopfield-update-rule-two-state-neurons-updated-one-at-a-time) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-08 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-08 | [solution](problems/0121-vector-element-wise-sum) |
 | [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-12-18 | [solution](problems/0214-chain-rule-for-composite-functions) |
+| [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-12-22 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |
+| [Derivative of Softmax](https://www.deep-ml.com/problems/219) | medium | 2026-12-22 | [solution](problems/0219-derivative-of-softmax) |
 | [Implement Gradient Descent Variants with MSE Loss](https://www.deep-ml.com/problems/47) | medium | 2026-12-19 | [solution](problems/0047-implement-gradient-descent-variants-with-mse-loss) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-20 | [solution](problems/0009-matrix-times-matrix) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-20 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [Numerical Gradient Checking](https://www.deep-ml.com/problems/313) | medium | 2026-12-18 | [solution](problems/0313-numerical-gradient-checking) |
+| [Numerically Stable Cross-Entropy](https://www.deep-ml.com/problems/914) | medium | 2026-12-22 | [solution](problems/0914-numerically-stable-cross-entropy) |
 | [Product Rule for Derivatives](https://www.deep-ml.com/problems/309) | medium | 2026-12-18 | [solution](problems/0309-product-rule-for-derivatives) |
 
 ## Labs
