@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:28:34.576Z",
+  "generated_at": "2026-12-23T05:27:42.711Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -284,6 +284,17 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-12-22T14:28:33.835Z",
       "last_pushed_at": "2026-12-22T14:28:33.835Z"
+    },
+    "math:233": {
+      "kind": "math",
+      "id": "233",
+      "title": "Label Smoothing",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/233",
+      "path": "math/0233-label-smoothing",
+      "first_solved_at": "2026-12-23T05:27:41.729Z",
+      "last_pushed_at": "2026-12-23T05:27:41.729Z"
     }
   }
 }
