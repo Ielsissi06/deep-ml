@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:27:42.711Z",
+  "generated_at": "2026-12-23T05:44:57.700Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -295,6 +295,19 @@
       "path": "math/0233-label-smoothing",
       "first_solved_at": "2026-12-23T05:27:41.729Z",
       "last_pushed_at": "2026-12-23T05:27:41.729Z"
+    },
+    "intuition:how-surprising": {
+      "kind": "intuition",
+      "id": "how-surprising",
+      "title": "How surprising?",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/how-surprising",
+      "path": "intuition/how-surprising-how-surprising",
+      "first_solved_at": "2026-12-23T05:44:56.147Z",
+      "last_pushed_at": "2026-12-23T05:44:56.147Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
