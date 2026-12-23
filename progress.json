@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:24:33.743Z",
+  "generated_at": "2026-12-27T15:24:35.973Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -902,6 +902,136 @@
       "last_pushed_at": "2026-12-22T15:30:32.052Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:205": {
+      "kind": "problem",
+      "id": "205",
+      "title": "Entropy & Cross-Entropy",
+      "difficulty": "medium",
+      "category": "Information Theory",
+      "url": "https://www.deep-ml.com/problems/205",
+      "path": "problems/0205-entropy-cross-entropy",
+      "first_solved_at": "2026-12-23T06:15:43.466Z",
+      "last_pushed_at": "2026-12-23T06:15:43.466Z",
+      "language": "python",
+      "lines": 26
+    },
+    "problem:204": {
+      "kind": "problem",
+      "id": "204",
+      "title": "Mutual Information",
+      "difficulty": "medium",
+      "category": "Information Theory",
+      "url": "https://www.deep-ml.com/problems/204",
+      "path": "problems/0204-mutual-information",
+      "first_solved_at": "2026-12-23T07:39:56.105Z",
+      "last_pushed_at": "2026-12-23T07:39:56.105Z",
+      "language": "python",
+      "lines": 22
+    },
+    "problem:1268": {
+      "kind": "problem",
+      "id": "1268",
+      "title": "Tensor Puzzle: Ones Vector from First Principles",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1268",
+      "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
+      "first_solved_at": "2026-12-23T07:52:51.987Z",
+      "last_pushed_at": "2026-12-23T07:52:51.987Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:1269": {
+      "kind": "problem",
+      "id": "1269",
+      "title": "Tensor Puzzle: Sum a Vector with a Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1269",
+      "path": "problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product",
+      "first_solved_at": "2026-12-23T07:58:22.813Z",
+      "last_pushed_at": "2026-12-23T07:58:22.813Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:1270": {
+      "kind": "problem",
+      "id": "1270",
+      "title": "Tensor Puzzle: Outer Product via Broadcasting",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1270",
+      "path": "problems/1270-tensor-puzzle-outer-product-via-broadcasting",
+      "first_solved_at": "2026-12-23T08:05:45.692Z",
+      "last_pushed_at": "2026-12-23T08:05:45.692Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:1275": {
+      "kind": "problem",
+      "id": "1275",
+      "title": "Tensor Puzzle: First-Order Difference",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1275",
+      "path": "problems/1275-tensor-puzzle-first-order-difference",
+      "first_solved_at": "2026-12-23T08:19:24.860Z",
+      "last_pushed_at": "2026-12-23T08:19:24.860Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:1276": {
+      "kind": "problem",
+      "id": "1276",
+      "title": "Tensor Puzzle: Stack Two Vectors as Rows",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1276",
+      "path": "problems/1276-tensor-puzzle-stack-two-vectors-as-rows",
+      "first_solved_at": "2026-12-23T08:26:04.363Z",
+      "last_pushed_at": "2026-12-23T08:26:04.363Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:1277": {
+      "kind": "problem",
+      "id": "1277",
+      "title": "Tensor Puzzle: Circular Roll by One",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1277",
+      "path": "problems/1277-tensor-puzzle-circular-roll-by-one",
+      "first_solved_at": "2026-12-23T08:31:16.997Z",
+      "last_pushed_at": "2026-12-23T08:31:16.997Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:24": {
+      "kind": "problem",
+      "id": "24",
+      "title": "Single Neuron",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/24",
+      "path": "problems/0024-single-neuron",
+      "first_solved_at": "2026-12-23T10:55:41.327Z",
+      "last_pushed_at": "2026-12-23T10:55:41.327Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:1224": {
+      "kind": "problem",
+      "id": "1224",
+      "title": "Single Linear Neuron Forward",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1224",
+      "path": "problems/1224-single-linear-neuron-forward",
+      "first_solved_at": "2026-12-23T11:05:57.033Z",
+      "last_pushed_at": "2026-12-23T11:05:57.033Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
