@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:48:19.861Z",
+  "generated_at": "2026-12-24T11:40:39.209Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -354,6 +354,19 @@
       "path": "math/0536-counting-recommender-parameters-mf-autorec-and-neumf-on-movielens-1m",
       "first_solved_at": "2026-12-24T09:48:19.024Z",
       "last_pushed_at": "2026-12-24T09:48:19.024Z"
+    },
+    "intuition:whos-to-blame": {
+      "kind": "intuition",
+      "id": "whos-to-blame",
+      "title": "Who’s to blame",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/whos-to-blame",
+      "path": "intuition/whos-to-blame-who-s-to-blame",
+      "first_solved_at": "2026-12-24T11:40:38.337Z",
+      "last_pushed_at": "2026-12-24T11:40:38.337Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
