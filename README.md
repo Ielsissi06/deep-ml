@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**84** solved · 41 problems · 1 labs · 30 math · 12 intuition
+**91** solved · 48 problems · 1 labs · 30 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,7 +12,9 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Backprop a Linear Layer by Hand](https://www.deep-ml.com/problems/898) | easy | 2026-12-24 | [solution](problems/0898-backprop-a-linear-layer-by-hand) |
 | [Calculate Conditional Probability from Data](https://www.deep-ml.com/problems/168) | easy | 2026-12-20 | [solution](problems/0168-calculate-conditional-probability-from-data) |
+| [Calculate Number of Parameters in Neural Network](https://www.deep-ml.com/problems/371) | easy | 2026-12-24 | [solution](problems/0371-calculate-number-of-parameters-in-neural-network) |
 | [Coefficient of Variation per Group with Small-Sample Correction](https://www.deep-ml.com/problems/2236) | easy | 2026-12-19 | [solution](problems/2236-coefficient-of-variation-per-group-with-small-sample-correction) |
 | [Compute the Cross Product of Two 3D Vectors](https://www.deep-ml.com/problems/118) | easy | 2026-12-20 | [solution](problems/0118-compute-the-cross-product-of-two-3d-vectors) |
 | [Convert Vector to Diagonal Matrix](https://www.deep-ml.com/problems/35) | easy | 2026-12-20 | [solution](problems/0035-convert-vector-to-diagonal-matrix) |
@@ -23,6 +25,9 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Expected Value and Variance of an n-Sided Die](https://www.deep-ml.com/problems/179) | easy | 2026-12-21 | [solution](problems/0179-expected-value-and-variance-of-an-n-sided-die) |
 | [Feature Scaling Implementation](https://www.deep-ml.com/problems/16) | easy | 2026-12-19 | [solution](problems/0016-feature-scaling-implementation) |
 | [Gradient Direction and Magnitude](https://www.deep-ml.com/problems/308) | easy | 2026-12-18 | [solution](problems/0308-gradient-direction-and-magnitude) |
+| [Implement the Softplus Activation Function](https://www.deep-ml.com/problems/99) | easy | 2026-12-24 | [solution](problems/0099-implement-the-softplus-activation-function) |
+| [Implement the Softsign Activation Function](https://www.deep-ml.com/problems/100) | easy | 2026-12-24 | [solution](problems/0100-implement-the-softsign-activation-function) |
+| [Implement the Tanh Activation Function](https://www.deep-ml.com/problems/264) | easy | 2026-12-24 | [solution](problems/0264-implement-the-tanh-activation-function) |
 | [Linear Regression Using Gradient Descent](https://www.deep-ml.com/problems/15) | easy | 2026-12-19 | [solution](problems/0015-linear-regression-using-gradient-descent) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-08 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Min-Max Scaling of Feature Values](https://www.deep-ml.com/problems/112) | easy | 2026-12-19 | [solution](problems/0112-min-max-scaling-of-feature-values) |
@@ -40,8 +45,10 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tensor Puzzle: Sum a Vector with a Dot Product](https://www.deep-ml.com/problems/1269) | easy | 2026-12-23 | [solution](problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product) |
 | [The Derivative Along a Path: Multivariable Chain Rule with a Finite-Difference Check](https://www.deep-ml.com/problems/2858) | easy | 2026-12-19 | [solution](problems/2858-the-derivative-along-a-path-multivariable-chain-rule-with-a-finite-difference-check) |
 | [The Hopfield Update Rule: Two-State Neurons Updated One at a Time](https://www.deep-ml.com/problems/2519) | easy | 2026-11-30 | [solution](problems/2519-the-hopfield-update-rule-two-state-neurons-updated-one-at-a-time) |
+| [Tinygrad: Backprop a Linear Layer by Hand](https://www.deep-ml.com/problems/919) | easy | 2026-12-24 | [solution](problems/0919-tinygrad-backprop-a-linear-layer-by-hand) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-08 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-08 | [solution](problems/0121-vector-element-wise-sum) |
+| [Backpropagation Gradients for a Dense Layer](https://www.deep-ml.com/problems/1076) | medium | 2026-12-24 | [solution](problems/1076-backpropagation-gradients-for-a-dense-layer) |
 | [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-12-18 | [solution](problems/0214-chain-rule-for-composite-functions) |
 | [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-12-22 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |
 | [Derivative of Softmax](https://www.deep-ml.com/problems/219) | medium | 2026-12-22 | [solution](problems/0219-derivative-of-softmax) |
