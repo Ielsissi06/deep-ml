@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:44:13.821Z",
+  "generated_at": "2026-12-24T09:48:19.861Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -343,6 +343,17 @@
       "path": "math/0277-what-the-bias-term-buys-affine-maps-the-bias-gradient-and-when-it-is-redundant",
       "first_solved_at": "2026-12-23T10:44:13.098Z",
       "last_pushed_at": "2026-12-23T10:44:13.098Z"
+    },
+    "math:536": {
+      "kind": "math",
+      "id": "536",
+      "title": "Counting Recommender Parameters: MF, AutoRec and NeuMF on MovieLens-1M",
+      "difficulty": "easy",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/536",
+      "path": "math/0536-counting-recommender-parameters-mf-autorec-and-neumf-on-movielens-1m",
+      "first_solved_at": "2026-12-24T09:48:19.024Z",
+      "last_pushed_at": "2026-12-24T09:48:19.024Z"
     }
   }
 }
