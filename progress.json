@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:07:49.747Z",
+  "generated_at": "2026-12-25T11:50:36.210Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -411,6 +411,17 @@
       "path": "math/0331-from-thread-index-to-memory-address-row-major-offsets-channels-and-coalescing",
       "first_solved_at": "2026-12-25T11:07:48.800Z",
       "last_pushed_at": "2026-12-25T11:07:48.800Z"
+    },
+    "math:172": {
+      "kind": "math",
+      "id": "172",
+      "title": "The GPU Memory Hierarchy and the Decode Latency Floor",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/172",
+      "path": "math/0172-the-gpu-memory-hierarchy-and-the-decode-latency-floor",
+      "first_solved_at": "2026-12-25T11:50:35.556Z",
+      "last_pushed_at": "2026-12-25T11:50:35.556Z"
     }
   }
 }
