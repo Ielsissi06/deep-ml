@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**33** solved · 2 problems · 0 labs · 20 math · 11 intuition
+**34** solved · 2 problems · 0 labs · 21 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -27,6 +27,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-12-08 | [solution](math/0009-matrix-basics) |
 | [Odds, Log-Odds, and Reading Logistic Coefficients](https://www.deep-ml.com/math-problems/90) | easy | 2026-12-21 | [solution](math/0090-odds-log-odds-and-reading-logistic-coefficients) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-20 | [solution](math/0019-probability-fundamentals) |
+| [Sizing a CUDA Launch: Ceiling Division, Idle Threads and Grid-Stride Loops](https://www.deep-ml.com/math-problems/330) | easy | 2026-12-25 | [solution](math/0330-sizing-a-cuda-launch-ceiling-division-idle-threads-and-grid-stride-loops) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-12-07 | [solution](math/0007-vector-operations) |
 | [What the Bias Term Buys: Affine Maps, the Bias Gradient and When It Is Redundant](https://www.deep-ml.com/math-problems/277) | easy | 2026-12-23 | [solution](math/0277-what-the-bias-term-buys-affine-maps-the-bias-gradient-and-when-it-is-redundant) |
 | [Why Minibatches: Gradient Variance vs Batch Size](https://www.deep-ml.com/math-problems/130) | easy | 2026-12-19 | [solution](math/0130-why-minibatches-gradient-variance-vs-batch-size) |
