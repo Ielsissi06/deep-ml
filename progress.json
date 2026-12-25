@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:32:45.056Z",
+  "generated_at": "2026-12-25T11:07:49.747Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -400,6 +400,17 @@
       "path": "math/0330-sizing-a-cuda-launch-ceiling-division-idle-threads-and-grid-stride-loops",
       "first_solved_at": "2026-12-25T10:32:44.222Z",
       "last_pushed_at": "2026-12-25T10:32:44.222Z"
+    },
+    "math:331": {
+      "kind": "math",
+      "id": "331",
+      "title": "From Thread Index to Memory Address: Row-Major Offsets, Channels and Coalescing",
+      "difficulty": "easy",
+      "category": "GPU Programming",
+      "url": "https://www.deep-ml.com/math-problems/331",
+      "path": "math/0331-from-thread-index-to-memory-address-row-major-offsets-channels-and-coalescing",
+      "first_solved_at": "2026-12-25T11:07:48.800Z",
+      "last_pushed_at": "2026-12-25T11:07:48.800Z"
     }
   }
 }
