@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:24:38.613Z",
+  "generated_at": "2026-12-27T15:24:40.987Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -1123,6 +1123,110 @@
       "last_pushed_at": "2026-12-24T13:50:58.837Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:1201": {
+      "kind": "problem",
+      "id": "1201",
+      "title": "Your First CUDA Kernel: Thread Index",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1201",
+      "path": "problems/1201-your-first-cuda-kernel-thread-index",
+      "first_solved_at": "2026-12-25T12:06:52.875Z",
+      "last_pushed_at": "2026-12-25T12:06:52.875Z",
+      "language": "python",
+      "lines": 26
+    },
+    "problem:1202": {
+      "kind": "problem",
+      "id": "1202",
+      "title": "Vector Addition",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1202",
+      "path": "problems/1202-vector-addition",
+      "first_solved_at": "2026-12-25T12:32:26.925Z",
+      "last_pushed_at": "2026-12-25T12:32:26.925Z",
+      "language": "python",
+      "lines": 37
+    },
+    "problem:1205": {
+      "kind": "problem",
+      "id": "1205",
+      "title": "Grid-Stride Loop: Square Each Element",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1205",
+      "path": "problems/1205-grid-stride-loop-square-each-element",
+      "first_solved_at": "2026-12-25T12:56:27.997Z",
+      "last_pushed_at": "2026-12-25T12:56:27.997Z",
+      "language": "python",
+      "lines": 34
+    },
+    "problem:1674": {
+      "kind": "problem",
+      "id": "1674",
+      "title": "Catch a Bad Launch: CUDA Error Checking",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1674",
+      "path": "problems/1674-catch-a-bad-launch-cuda-error-checking",
+      "first_solved_at": "2026-12-25T13:40:37.373Z",
+      "last_pushed_at": "2026-12-25T13:40:37.373Z",
+      "language": "python",
+      "lines": 30
+    },
+    "problem:1206": {
+      "kind": "problem",
+      "id": "1206",
+      "title": "Add Two Matrices (2D Grid)",
+      "difficulty": "medium",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1206",
+      "path": "problems/1206-add-two-matrices-2d-grid",
+      "first_solved_at": "2026-12-25T14:08:59.772Z",
+      "last_pushed_at": "2026-12-25T14:08:59.772Z",
+      "language": "python",
+      "lines": 54
+    },
+    "problem:1309": {
+      "kind": "problem",
+      "id": "1309",
+      "title": "Coalesced Matrix Transpose",
+      "difficulty": "medium",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1309",
+      "path": "problems/1309-coalesced-matrix-transpose",
+      "first_solved_at": "2026-12-25T14:55:07.621Z",
+      "last_pushed_at": "2026-12-25T14:55:07.621Z",
+      "language": "python",
+      "lines": 36
+    },
+    "problem:1207": {
+      "kind": "problem",
+      "id": "1207",
+      "title": "Parallel Reduction: Array Sum",
+      "difficulty": "medium",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1207",
+      "path": "problems/1207-parallel-reduction-array-sum",
+      "first_solved_at": "2026-12-25T16:02:32.626Z",
+      "last_pushed_at": "2026-12-25T16:02:32.626Z",
+      "language": "python",
+      "lines": 44
+    },
+    "problem:1312": {
+      "kind": "problem",
+      "id": "1312",
+      "title": "Warp Shuffle Reduction",
+      "difficulty": "medium",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1312",
+      "path": "problems/1312-warp-shuffle-reduction",
+      "first_solved_at": "2026-12-25T16:43:43.964Z",
+      "last_pushed_at": "2026-12-25T16:43:43.964Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }

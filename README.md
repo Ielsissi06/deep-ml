@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**91** solved · 48 problems · 1 labs · 30 math · 12 intuition
+**99** solved · 56 problems · 1 labs · 30 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -15,6 +15,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Backprop a Linear Layer by Hand](https://www.deep-ml.com/problems/898) | easy | 2026-12-24 | [solution](problems/0898-backprop-a-linear-layer-by-hand) |
 | [Calculate Conditional Probability from Data](https://www.deep-ml.com/problems/168) | easy | 2026-12-20 | [solution](problems/0168-calculate-conditional-probability-from-data) |
 | [Calculate Number of Parameters in Neural Network](https://www.deep-ml.com/problems/371) | easy | 2026-12-24 | [solution](problems/0371-calculate-number-of-parameters-in-neural-network) |
+| [Catch a Bad Launch: CUDA Error Checking](https://www.deep-ml.com/problems/1674) | easy | 2026-12-25 | [solution](problems/1674-catch-a-bad-launch-cuda-error-checking) |
 | [Coefficient of Variation per Group with Small-Sample Correction](https://www.deep-ml.com/problems/2236) | easy | 2026-12-19 | [solution](problems/2236-coefficient-of-variation-per-group-with-small-sample-correction) |
 | [Compute the Cross Product of Two 3D Vectors](https://www.deep-ml.com/problems/118) | easy | 2026-12-20 | [solution](problems/0118-compute-the-cross-product-of-two-3d-vectors) |
 | [Convert Vector to Diagonal Matrix](https://www.deep-ml.com/problems/35) | easy | 2026-12-20 | [solution](problems/0035-convert-vector-to-diagonal-matrix) |
@@ -25,6 +26,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Expected Value and Variance of an n-Sided Die](https://www.deep-ml.com/problems/179) | easy | 2026-12-21 | [solution](problems/0179-expected-value-and-variance-of-an-n-sided-die) |
 | [Feature Scaling Implementation](https://www.deep-ml.com/problems/16) | easy | 2026-12-19 | [solution](problems/0016-feature-scaling-implementation) |
 | [Gradient Direction and Magnitude](https://www.deep-ml.com/problems/308) | easy | 2026-12-18 | [solution](problems/0308-gradient-direction-and-magnitude) |
+| [Grid-Stride Loop: Square Each Element](https://www.deep-ml.com/problems/1205) | easy | 2026-12-25 | [solution](problems/1205-grid-stride-loop-square-each-element) |
 | [Implement the Softplus Activation Function](https://www.deep-ml.com/problems/99) | easy | 2026-12-24 | [solution](problems/0099-implement-the-softplus-activation-function) |
 | [Implement the Softsign Activation Function](https://www.deep-ml.com/problems/100) | easy | 2026-12-24 | [solution](problems/0100-implement-the-softsign-activation-function) |
 | [Implement the Tanh Activation Function](https://www.deep-ml.com/problems/264) | easy | 2026-12-24 | [solution](problems/0264-implement-the-tanh-activation-function) |
@@ -47,9 +49,13 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Hopfield Update Rule: Two-State Neurons Updated One at a Time](https://www.deep-ml.com/problems/2519) | easy | 2026-11-30 | [solution](problems/2519-the-hopfield-update-rule-two-state-neurons-updated-one-at-a-time) |
 | [Tinygrad: Backprop a Linear Layer by Hand](https://www.deep-ml.com/problems/919) | easy | 2026-12-24 | [solution](problems/0919-tinygrad-backprop-a-linear-layer-by-hand) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-08 | [solution](problems/0002-transpose-of-a-matrix) |
+| [Vector Addition](https://www.deep-ml.com/problems/1202) | easy | 2026-12-25 | [solution](problems/1202-vector-addition) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-08 | [solution](problems/0121-vector-element-wise-sum) |
+| [Your First CUDA Kernel: Thread Index](https://www.deep-ml.com/problems/1201) | easy | 2026-12-25 | [solution](problems/1201-your-first-cuda-kernel-thread-index) |
+| [Add Two Matrices (2D Grid)](https://www.deep-ml.com/problems/1206) | medium | 2026-12-25 | [solution](problems/1206-add-two-matrices-2d-grid) |
 | [Backpropagation Gradients for a Dense Layer](https://www.deep-ml.com/problems/1076) | medium | 2026-12-24 | [solution](problems/1076-backpropagation-gradients-for-a-dense-layer) |
 | [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-12-18 | [solution](problems/0214-chain-rule-for-composite-functions) |
+| [Coalesced Matrix Transpose](https://www.deep-ml.com/problems/1309) | medium | 2026-12-25 | [solution](problems/1309-coalesced-matrix-transpose) |
 | [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-12-22 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |
 | [Derivative of Softmax](https://www.deep-ml.com/problems/219) | medium | 2026-12-22 | [solution](problems/0219-derivative-of-softmax) |
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-12-23 | [solution](problems/0205-entropy-cross-entropy) |
@@ -59,7 +65,9 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-20 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [Numerical Gradient Checking](https://www.deep-ml.com/problems/313) | medium | 2026-12-18 | [solution](problems/0313-numerical-gradient-checking) |
 | [Numerically Stable Cross-Entropy](https://www.deep-ml.com/problems/914) | medium | 2026-12-22 | [solution](problems/0914-numerically-stable-cross-entropy) |
+| [Parallel Reduction: Array Sum](https://www.deep-ml.com/problems/1207) | medium | 2026-12-25 | [solution](problems/1207-parallel-reduction-array-sum) |
 | [Product Rule for Derivatives](https://www.deep-ml.com/problems/309) | medium | 2026-12-18 | [solution](problems/0309-product-rule-for-derivatives) |
+| [Warp Shuffle Reduction](https://www.deep-ml.com/problems/1312) | medium | 2026-12-25 | [solution](problems/1312-warp-shuffle-reduction) |
 
 ## Labs
 
