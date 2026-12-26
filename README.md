@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**36** solved · 2 problems · 0 labs · 23 math · 11 intuition
+**37** solved · 2 problems · 0 labs · 23 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -52,6 +52,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-19 | [solution](intuition/fair-share-fair-share) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-20 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [How surprising?](https://www.deep-ml.com/intuition/how-surprising) | easy | 2026-12-23 | [solution](intuition/how-surprising-how-surprising) |
+| [Is it the math or the memory?](https://www.deep-ml.com/intuition/math-or-memory) | easy | 2026-12-26 | [solution](intuition/math-or-memory-is-it-the-math-or-the-memory) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-19 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-07 | [solution](intuition/match-score-match-score) |
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-21 | [solution](intuition/scores-into-chances-scores-into-chances) |

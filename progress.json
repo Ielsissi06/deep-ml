@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:50:36.210Z",
+  "generated_at": "2026-12-26T07:16:16.859Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -422,6 +422,19 @@
       "path": "math/0172-the-gpu-memory-hierarchy-and-the-decode-latency-floor",
       "first_solved_at": "2026-12-25T11:50:35.556Z",
       "last_pushed_at": "2026-12-25T11:50:35.556Z"
+    },
+    "intuition:math-or-memory": {
+      "kind": "intuition",
+      "id": "math-or-memory",
+      "title": "Is it the math or the memory?",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/math-or-memory",
+      "path": "intuition/math-or-memory-is-it-the-math-or-the-memory",
+      "first_solved_at": "2026-12-26T07:16:15.907Z",
+      "last_pushed_at": "2026-12-26T07:16:15.907Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
