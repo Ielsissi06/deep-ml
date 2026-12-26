@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:45:07.168Z",
+  "generated_at": "2026-12-26T10:09:50.184Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -457,6 +457,17 @@
       "path": "math/0064-roofline-time-is-the-max-of-bytes-bw-and-flops-peak",
       "first_solved_at": "2026-12-26T09:45:06.309Z",
       "last_pushed_at": "2026-12-26T09:45:06.309Z"
+    },
+    "math:332": {
+      "kind": "math",
+      "id": "332",
+      "title": "The Bandwidth Floor: How Fast Can an Element-wise Kernel Be?",
+      "difficulty": "medium",
+      "category": "GPU Programming",
+      "url": "https://www.deep-ml.com/math-problems/332",
+      "path": "math/0332-the-bandwidth-floor-how-fast-can-an-element-wise-kernel-be",
+      "first_solved_at": "2026-12-26T10:09:49.020Z",
+      "last_pushed_at": "2026-12-26T10:09:49.020Z"
     }
   }
 }
