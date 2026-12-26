@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:09:50.184Z",
+  "generated_at": "2026-12-26T15:32:56.680Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -468,6 +468,17 @@
       "path": "math/0332-the-bandwidth-floor-how-fast-can-an-element-wise-kernel-be",
       "first_solved_at": "2026-12-26T10:09:49.020Z",
       "last_pushed_at": "2026-12-26T10:09:49.020Z"
+    },
+    "math:668": {
+      "kind": "math",
+      "id": "668",
+      "title": "Where a Training Step's Time Goes: Amdahl, Overlap, Launches and the Data Loader",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/668",
+      "path": "math/0668-where-a-training-step-s-time-goes-amdahl-overlap-launches-and-the-data-loader",
+      "first_solved_at": "2026-12-26T15:32:55.995Z",
+      "last_pushed_at": "2026-12-26T15:32:55.995Z"
     }
   }
 }
