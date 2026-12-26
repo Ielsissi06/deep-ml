@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:16:16.859Z",
+  "generated_at": "2026-12-26T09:22:29.488Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -435,6 +435,17 @@
       "last_pushed_at": "2026-12-26T07:16:15.907Z",
       "language": "python",
       "lines": 8
+    },
+    "math:63": {
+      "kind": "math",
+      "id": "63",
+      "title": "Arithmetic Intensity of Matmul vs Decode Attention",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/63",
+      "path": "math/0063-arithmetic-intensity-of-matmul-vs-decode-attention",
+      "first_solved_at": "2026-12-26T09:22:28.799Z",
+      "last_pushed_at": "2026-12-26T09:22:28.799Z"
     }
   }
 }
