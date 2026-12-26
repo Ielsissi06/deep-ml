@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**41** solved · 2 problems · 0 labs · 27 math · 12 intuition
+**42** solved · 2 problems · 0 labs · 28 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -35,6 +35,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Arithmetic Intensity of Matmul vs Decode Attention](https://www.deep-ml.com/math-problems/63) | medium | 2026-12-26 | [solution](math/0063-arithmetic-intensity-of-matmul-vs-decode-attention) |
 | [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-12-24 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-12-20 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
+| [GPU Mapping: Coalescing, Occupancy and Tensor-Core Tiles](https://www.deep-ml.com/math-problems/216) | medium | 2026-12-26 | [solution](math/0216-gpu-mapping-coalescing-occupancy-and-tensor-core-tiles) |
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-12-23 | [solution](math/0024-information-theory-entropy) |
 | [Label Smoothing](https://www.deep-ml.com/math-problems/233) | medium | 2026-12-23 | [solution](math/0233-label-smoothing) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-08 | [solution](math/0010-matrix-multiplication) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:32:56.680Z",
+  "generated_at": "2026-12-26T16:02:28.567Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -479,6 +479,17 @@
       "path": "math/0668-where-a-training-step-s-time-goes-amdahl-overlap-launches-and-the-data-loader",
       "first_solved_at": "2026-12-26T15:32:55.995Z",
       "last_pushed_at": "2026-12-26T15:32:55.995Z"
+    },
+    "math:216": {
+      "kind": "math",
+      "id": "216",
+      "title": "GPU Mapping: Coalescing, Occupancy and Tensor-Core Tiles",
+      "difficulty": "medium",
+      "category": "ML Compilers",
+      "url": "https://www.deep-ml.com/math-problems/216",
+      "path": "math/0216-gpu-mapping-coalescing-occupancy-and-tensor-core-tiles",
+      "first_solved_at": "2026-12-26T16:02:27.797Z",
+      "last_pushed_at": "2026-12-26T16:02:27.797Z"
     }
   }
 }
