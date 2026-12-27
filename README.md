@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**108** solved · 65 problems · 1 labs · 30 math · 12 intuition
+**111** solved · 68 problems · 1 labs · 30 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -59,6 +59,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Your First CUDA Kernel: Thread Index](https://www.deep-ml.com/problems/1201) | easy | 2026-12-25 | [solution](problems/1201-your-first-cuda-kernel-thread-index) |
 | [Add Two Matrices (2D Grid)](https://www.deep-ml.com/problems/1206) | medium | 2026-12-25 | [solution](problems/1206-add-two-matrices-2d-grid) |
 | [Backpropagation Gradients for a Dense Layer](https://www.deep-ml.com/problems/1076) | medium | 2026-12-24 | [solution](problems/1076-backpropagation-gradients-for-a-dense-layer) |
+| [Benchmark a Kernel on an Asynchronous GPU: Warm-Up, Synchronize, Median and IQR](https://www.deep-ml.com/problems/2373) | medium | 2026-12-27 | [solution](problems/2373-benchmark-a-kernel-on-an-asynchronous-gpu-warm-up-synchronize-median-and-iqr) |
 | [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-12-18 | [solution](problems/0214-chain-rule-for-composite-functions) |
 | [Classify LLM Prefill vs Decode as Compute-Bound or Memory-Bound](https://www.deep-ml.com/problems/417) | medium | 2026-12-26 | [solution](problems/0417-classify-llm-prefill-vs-decode-as-compute-bound-or-memory-bound) |
 | [Coalesced Matrix Transpose](https://www.deep-ml.com/problems/1309) | medium | 2026-12-25 | [solution](problems/1309-coalesced-matrix-transpose) |
@@ -70,11 +71,13 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Gradient Descent Variants with MSE Loss](https://www.deep-ml.com/problems/47) | medium | 2026-12-19 | [solution](problems/0047-implement-gradient-descent-variants-with-mse-loss) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-20 | [solution](problems/0009-matrix-times-matrix) |
 | [Mutual Information](https://www.deep-ml.com/problems/204) | medium | 2026-12-23 | [solution](problems/0204-mutual-information) |
+| [Naive Matrix Multiplication](https://www.deep-ml.com/problems/1209) | medium | 2026-12-27 | [solution](problems/1209-naive-matrix-multiplication) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-20 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [Numerical Gradient Checking](https://www.deep-ml.com/problems/313) | medium | 2026-12-18 | [solution](problems/0313-numerical-gradient-checking) |
 | [Numerically Stable Cross-Entropy](https://www.deep-ml.com/problems/914) | medium | 2026-12-22 | [solution](problems/0914-numerically-stable-cross-entropy) |
 | [Parallel Reduction: Array Sum](https://www.deep-ml.com/problems/1207) | medium | 2026-12-25 | [solution](problems/1207-parallel-reduction-array-sum) |
 | [Product Rule for Derivatives](https://www.deep-ml.com/problems/309) | medium | 2026-12-18 | [solution](problems/0309-product-rule-for-derivatives) |
+| [Read a Profiler Trace: GPU Idle Time, Exposed Communication and the Step's Bottleneck](https://www.deep-ml.com/problems/2374) | medium | 2026-12-27 | [solution](problems/2374-read-a-profiler-trace-gpu-idle-time-exposed-communication-and-the-step-s-bottleneck) |
 | [Roofline Model Analysis for GPU Operations](https://www.deep-ml.com/problems/415) | medium | 2026-12-26 | [solution](problems/0415-roofline-model-analysis-for-gpu-operations) |
 | [Warp Shuffle Reduction](https://www.deep-ml.com/problems/1312) | medium | 2026-12-25 | [solution](problems/1312-warp-shuffle-reduction) |
 

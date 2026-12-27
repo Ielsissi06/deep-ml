@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:24:43.207Z",
+  "generated_at": "2026-12-27T15:24:45.712Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -1344,6 +1344,45 @@
       "last_pushed_at": "2026-12-26T17:52:58.062Z",
       "language": "python",
       "lines": 47
+    },
+    "problem:2373": {
+      "kind": "problem",
+      "id": "2373",
+      "title": "Benchmark a Kernel on an Asynchronous GPU: Warm-Up, Synchronize, Median and IQR",
+      "difficulty": "medium",
+      "category": "Performance Optimization",
+      "url": "https://www.deep-ml.com/problems/2373",
+      "path": "problems/2373-benchmark-a-kernel-on-an-asynchronous-gpu-warm-up-synchronize-median-and-iqr",
+      "first_solved_at": "2026-12-27T07:42:10.620Z",
+      "last_pushed_at": "2026-12-27T07:42:10.620Z",
+      "language": "python",
+      "lines": 78
+    },
+    "problem:2374": {
+      "kind": "problem",
+      "id": "2374",
+      "title": "Read a Profiler Trace: GPU Idle Time, Exposed Communication and the Step's Bottleneck",
+      "difficulty": "medium",
+      "category": "Performance Optimization",
+      "url": "https://www.deep-ml.com/problems/2374",
+      "path": "problems/2374-read-a-profiler-trace-gpu-idle-time-exposed-communication-and-the-step-s-bottleneck",
+      "first_solved_at": "2026-12-27T09:50:20.076Z",
+      "last_pushed_at": "2026-12-27T09:50:20.076Z",
+      "language": "python",
+      "lines": 81
+    },
+    "problem:1209": {
+      "kind": "problem",
+      "id": "1209",
+      "title": "Naive Matrix Multiplication",
+      "difficulty": "medium",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1209",
+      "path": "problems/1209-naive-matrix-multiplication",
+      "first_solved_at": "2026-12-27T15:08:44.120Z",
+      "last_pushed_at": "2026-12-27T15:08:44.120Z",
+      "language": "python",
+      "lines": 58
     }
   }
 }
