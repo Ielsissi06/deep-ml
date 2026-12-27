@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:53:49.992Z",
+  "generated_at": "2026-12-27T14:25:15.861Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -514,6 +514,17 @@
       "path": "math/0333-the-reduction-tree-steps-adds-barriers-and-rounding-error",
       "first_solved_at": "2026-12-27T13:53:49.250Z",
       "last_pushed_at": "2026-12-27T13:53:49.250Z"
+    },
+    "math:334": {
+      "kind": "math",
+      "id": "334",
+      "title": "Naive Matrix Multiply: Loads per Output and Why Tiling Exists",
+      "difficulty": "medium",
+      "category": "GPU Programming",
+      "url": "https://www.deep-ml.com/math-problems/334",
+      "path": "math/0334-naive-matrix-multiply-loads-per-output-and-why-tiling-exists",
+      "first_solved_at": "2026-12-27T14:25:15.015Z",
+      "last_pushed_at": "2026-12-27T14:25:15.015Z"
     }
   }
 }
