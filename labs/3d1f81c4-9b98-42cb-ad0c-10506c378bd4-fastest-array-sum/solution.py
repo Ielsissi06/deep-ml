@@ -6,7 +6,7 @@
 // This starter is correct but slow: a single block of 256 threads walks the
 // whole array, so one of the GPU's 40 multiprocessors does all the work.
 
-__global__ void sum_multi_block(const float* x, int n, float* blocksharemem) {
+__global__ void sum_multi_block(const float* x, int n, float* out) {
     __shared__ float s[256];
     float accum = 0.0f;
 
@@ -20,37 +20,10 @@ __global__ void sum_multi_block(const float* x, int n, float* blocksharemem) {
         __syncthreads();
     }
 
-    if (threadIdx.x == 0) blocksharemem[blockIdx.x] = s[0];
-}
-
-__global__ void sum_one_block(const float* x, int n, float* out) {
-    __shared__ float s[256];
-    float acc = 0.0f;
-
-    for (int i = threadIdx.x; i < n; i += blockDim.x)
-        acc += x[i];
-
-    s[threadIdx.x] = acc;
-    __syncthreads();
-
-    for (int k = blockDim.x / 2; k > 0; k >>= 1) {
-        if (threadIdx.x < k)
-            s[threadIdx.x] += s[threadIdx.x + k];
-
-        __syncthreads();
-    }
-
-    if (threadIdx.x == 0)
-        out[0] = s[0];
+    if (threadIdx.x == 0) atomicAdd(out, s[0]);
 }
 
 extern "C" void array_sum(const float* x, int n, float* out) {
-
-    float* blocksharemem;
-    cudaMalloc(&blocksharemem, 160*sizeof(float));
-
-    sum_multi_block<<<160, 256>>>(x, n, blocksharemem);
-    sum_one_block<<<1,256>>>(blocksharemem, 160, out);
-
-    cudaFree(blocksharemem);
+    cudaMemsetAsync(out, 0, sizeof(float));
+    sum_multi_block<<<160, 256>>>(x, n, out);
 }
