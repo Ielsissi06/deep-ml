@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**42** solved · 2 problems · 0 labs · 28 math · 12 intuition
+**43** solved · 2 problems · 1 labs · 28 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-12-07 | [solution](problems/0083-dot-product-calculator) |
 | [The Hopfield Update Rule: Two-State Neurons Updated One at a Time](https://www.deep-ml.com/problems/2519) | easy | 2026-11-30 | [solution](problems/2519-the-hopfield-update-rule-two-state-neurons-updated-one-at-a-time) |
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Fastest Array Sum](https://www.deep-ml.com/labs/3d1f81c4-9b98-42cb-ad0c-10506c378bd4) | medium | 2026-12-27 | [solution](labs/3d1f81c4-9b98-42cb-ad0c-10506c378bd4-fastest-array-sum) |
 
 ## Math
 

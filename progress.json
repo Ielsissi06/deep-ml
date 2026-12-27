@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:02:28.567Z",
+  "generated_at": "2026-12-27T12:26:08.042Z",
   "items": {
     "problem:2519": {
       "kind": "problem",
@@ -490,6 +490,19 @@
       "path": "math/0216-gpu-mapping-coalescing-occupancy-and-tensor-core-tiles",
       "first_solved_at": "2026-12-26T16:02:27.797Z",
       "last_pushed_at": "2026-12-26T16:02:27.797Z"
+    },
+    "lab:3d1f81c4-9b98-42cb-ad0c-10506c378bd4": {
+      "kind": "lab",
+      "id": "3d1f81c4-9b98-42cb-ad0c-10506c378bd4",
+      "title": "Fastest Array Sum",
+      "difficulty": "medium",
+      "category": "GPU Kernels",
+      "url": "https://www.deep-ml.com/labs/3d1f81c4-9b98-42cb-ad0c-10506c378bd4",
+      "path": "labs/3d1f81c4-9b98-42cb-ad0c-10506c378bd4-fastest-array-sum",
+      "first_solved_at": "2026-12-27T12:26:07.442Z",
+      "last_pushed_at": "2026-12-27T12:26:07.442Z",
+      "language": "python",
+      "lines": 57
     }
   }
 }
