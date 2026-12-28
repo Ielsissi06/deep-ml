@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**112** solved · 68 problems · 1 labs · 30 math · 13 intuition
+**113** solved · 68 problems · 1 labs · 30 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -129,6 +129,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-07 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-20 | [solution](intuition/move-together-do-they-move-together) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-19 | [solution](intuition/fair-share-fair-share) |
+| [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-28 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-20 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [How surprising?](https://www.deep-ml.com/intuition/how-surprising) | easy | 2026-12-23 | [solution](intuition/how-surprising-how-surprising) |
 | [Is it the math or the memory?](https://www.deep-ml.com/intuition/math-or-memory) | easy | 2026-12-26 | [solution](intuition/math-or-memory-is-it-the-math-or-the-memory) |
