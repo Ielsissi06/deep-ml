@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**114** solved · 68 problems · 1 labs · 30 math · 15 intuition
+**115** solved · 68 problems · 2 labs · 30 math · 15 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -86,6 +86,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Fastest Array Sum](https://www.deep-ml.com/labs/3d1f81c4-9b98-42cb-ad0c-10506c378bd4) | medium | 2026-12-27 | [solution](labs/3d1f81c4-9b98-42cb-ad0c-10506c378bd4-fastest-array-sum) |
+| [Fit Linear Regression with Autograd](https://www.deep-ml.com/labs/9ff596ea-672e-4101-9ce4-0856c55b62c9) | medium | 2026-12-30 | [solution](labs/9ff596ea-672e-4101-9ce4-0856c55b62c9-fit-linear-regression-with-autograd) |
 
 ## Math
 
